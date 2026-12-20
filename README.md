@@ -143,6 +143,7 @@ MR is the merging of real and virtual worlds to produce new environments and vis
 ### Libs
 
 ### Tools & Resources
+- [visionOS.fan](https://visionos.fan/) - Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and free community submissions.
 - [Unity Mars]()
 
 ### Amazing apps
